@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hakan Rahel Bulut | Personal Fitness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Hakan Rahel Bulut">
+      <span class="brand-mark">HB</span>
+      <span>
+        <strong>Hakan Rahel Bulut</strong>
+        <small>IFBB Elite Pro</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#programs">Programlar</a>
+      <a href="#proof">Başarı</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#book" class="nav-cta">Başla</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">National Athlete · 2020/2024 Men’s Physique Champion</div>
+        <h1>Sahne disipliniyle kişisel fitness dönüşümü.</h1>
+        <p>Hakan Rahel Bulut’un yarışmacı fiziği, posing disiplini ve estetik odaklı antrenman yaklaşımını tıklanabilir bir MVP deneyimine çevirdik.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#book">Program Seç</a>
+          <a class="button ghost" href="#gallery">Fotoğrafları Gör</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-label="Hakan Rahel Bulut fotoğraf seçkisi">
+        <img class="hero-img main" src="./assets/photo-2.jpg" alt="Hakan Rahel Bulut yarışma sahnesinde kupa ile">
+        <img class="hero-img side top" src="./assets/photo-7.jpg" alt="Gym antrenman pozu">
+        <img class="hero-img side bottom" src="./assets/photo-0.jpg" alt="IFBB Pro Card başarısı">
+      </div>
+    </section>
+
+    <section class="stats" id="proof" aria-label="Profil özeti">
+      <article>
+        <strong>IFBB Elite Pro</strong>
+        <span>Pro Card ve Overall Winner çizgisi</span>
+      </article>
+      <article>
+        <strong>14K+</strong>
+        <span>Instagram takipçi kitlesi</span>
+      </article>
+      <article>
+        <strong>58</strong>
+        <span>Yarışma, gym ve lifestyle postu</span>
+      </article>
+      <article>
+        <strong>HB10</strong>
+        <span>Swiss Nutrition TR sporcu kodu</span>
+      </article>
+    </section>
+
+    <section class="split">
+      <div>
+        <span class="section-kicker">Metod</span>
+        <h2>Estetik fizik için dört parçalı takip sistemi.</h2>
+      </div>
+      <div class="method-grid">
+        <button class="method active" data-panel="panel-1">
+          <b>01</b>
+          <span>Vücut analizi</span>
+        </button>
+        <button class="method" data-panel="panel-2">
+          <b>02</b>
+          <span>Program</span>
+        </button>
+        <button class="method" data-panel="panel-3">
+          <b>03</b>
+          <span>Beslenme</span>
+        </button>
+        <button class="method" data-panel="panel-4">
+          <b>04</b>
+          <span>Check-in</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="dashboard" aria-live="polite">
+      <div class="phone-shell">
+        <div class="phone-head">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="profile-row">
+          <img src="./assets/photo-8.jpg" alt="Hakan Rahel Bulut profil görseli">
+          <div>
+            <b>HB Elite Plan</b>
+            <span>12 haftalık dönüşüm</span>
+          </div>
+        </div>
+        <div class="progress-card">
+          <div>
+            <span>Haftalık uyum</span>
+            <strong id="adherence">87%</strong>
+          </div>
+          <div class="meter"><i id="meterFill"></i></div>
+        </div>
+        <div class="mini-grid">
+          <button data-score="92">Push</button>
+          <button data-score="84">Pull</button>
+          <button data-score="78">Legs</button>
+          <button data-score="90">Pose</button>
+        </div>
+      </div>
+      <div class="panel active" id="panel-1">
+        <h3>İlk ekran: hedef + fotoğraf + ölçüm.</h3>
+        <p>Üye bel, kilo, yağ oranı, duruş fotoğrafı ve hedefini girer. Sistem hedefi “shred”, “lean bulk” veya “stage prep” olarak sınıflar.</p>
+      </div>
+      <div class="panel" id="panel-2">
+        <h3>Program ekranı: gün gün net plan.</h3>
+        <p>Push/Pull/Legs, posing ve cardio günleri ayrı görünür. Her hareket set, tekrar, tempo ve dinlenme süresiyle gelir.</p>
+      </div>
+      <div class="panel" id="panel-3">
+        <h3>Beslenme ekranı: sade makro takibi.</h3>
+        <p>Protein, karbonhidrat, yağ ve su hedefi takip edilir. Supplement alanı Swiss Nutrition kodu ile doğal monetizasyon noktasına döner.</p>
+      </div>
+      <div class="panel" id="panel-4">
+        <h3>Check-in ekranı: haftalık koç geri bildirimi.</h3>
+        <p>Fotoğraf yükle, kilo gir, yorgunluk seviyesini seç. Hakan tarafında tek ekranda gelişim ve aksiyon kararı görünür.</p>
+      </div>
+    </section>
+
+    <section class="programs" id="programs">
+      <div class="section-head">
+        <span class="section-kicker">Paketler</span>
+        <h2>Personal trainer MVP paketleri</h2>
+      </div>
+      <div class="program-grid">
+        <article class="program">
+          <div class="program-icon">S</div>
+          <h3>Shred Starter</h3>
+          <p>Yağ düşürme, estetik çizgi, haftalık check-in.</p>
+          <button>Detay</button>
+        </article>
+        <article class="program featured">
+          <div class="program-icon">E</div>
+          <h3>Elite Physique</h3>
+          <p>12 hafta antrenman, makro, posing ve form takibi.</p>
+          <button>Seç</button>
+        </article>
+        <article class="program">
+          <div class="program-icon">P</div>
+          <h3>Stage Prep</h3>
+          <p>Yarışmacı odaklı definasyon, posing ve peak week.</p>
+          <button>Başvur</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-head">
+        <span class="section-kicker">Fotoğraflar</span>
+        <h2>Public profil görsel dili</h2>
+      </div>
+      <div class="gallery">
+        <button><img src="./assets/photo-0.jpg" alt="IFBB Pro Card postu"></button>
+        <button><img src="./assets/photo-2.jpg" alt="Overall şampiyonluk postu"></button>
+        <button><img src="./assets/photo-5.jpg" alt="Gym sırt pozu"></button>
+        <button><img src="./assets/photo-7.jpg" alt="Bodybuilding gym pozu"></button>
+        <button><img src="./assets/photo-10.jpg" alt="Fitness lifestyle pozu"></button>
+        <button><img src="./assets/photo-11.jpg" alt="Lifestyle snow fotoğrafı"></button>
+      </div>
+    </section>
+
+    <section class="booking" id="book">
+      <div>
+        <span class="section-kicker">Başvuru</span>
+        <h2>Hızlı intake formu</h2>
+        <p>Bu MVP’de form gerçek backend’e bağlanmadı; demo için seçimleri ekranda canlı özetliyor.</p>
+      </div>
+      <form class="intake">
+        <label>
+          Hedef
+          <select id="goal">
+            <option>Yağ yakımı ve estetik görünüm</option>
+            <option>Kas kazanımı</option>
+            <option>Men’s physique hazırlığı</option>
+          </select>
+        </label>
+        <label>
+          Süre
+          <input id="weeks" type="range" min="4" max="16" value="12">
+        </label>
+        <label class="toggle">
+          <input id="posing" type="checkbox" checked>
+          <span>Posing koçluğu dahil</span>
+        </label>
+        <button type="submit">Özet Oluştur</button>
+        <output id="summary">12 haftalık Elite Physique planı hazır.</output>
+      </form>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button aria-label="Kapat">×</button>
+    <img alt="">
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
